@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:40:33.311Z",
+  "updatedAt": "2026-11-29T11:52:24.514Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -22,7 +22,7 @@
     {
       "label": "medium.com/tag/penetration-testing",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -34,7 +34,7 @@
     {
       "label": "medium.com/tag/infosec",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
