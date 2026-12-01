@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:31:17.035Z",
+  "updatedAt": "2026-12-01T20:57:32.631Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -154,7 +154,7 @@
     {
       "label": "wiz.io/blog",
       "ok": true,
-      "count": 733,
+      "count": 737,
       "error": null
     },
     {
@@ -213,9 +213,9 @@
     },
     {
       "label": "offsec.substack.com",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTP 403"
+      "error": null
     },
     {
       "label": "thehackernews.com",
@@ -345,9 +345,9 @@
     },
     {
       "label": "Dev.to: tag=pentesting",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 30,
+      "error": null
     }
   ]
 }
