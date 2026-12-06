@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:52:06.312Z",
+  "updatedAt": "2026-12-06T11:49:06.908Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -28,13 +28,13 @@
     {
       "label": "medium.com/tag/ctf-writeup",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "label": "medium.com/tag/infosec",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
