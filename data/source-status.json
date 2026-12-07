@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:49:06.908Z",
+  "updatedAt": "2026-12-07T13:14:11.665Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -28,7 +28,7 @@
     {
       "label": "medium.com/tag/ctf-writeup",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -327,9 +327,9 @@
     },
     {
       "label": "Dev.to: tag=ctf",
-      "ok": true,
-      "count": 30,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "Dev.to: tag=cybersecurity",
