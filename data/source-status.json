@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:04:00.574Z",
+  "updatedAt": "2026-12-13T17:32:01.817Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -22,7 +22,7 @@
     {
       "label": "medium.com/tag/penetration-testing",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -213,9 +213,9 @@
     },
     {
       "label": "offsec.substack.com",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "HTTP 403"
     },
     {
       "label": "thehackernews.com",
