@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:51:36.571Z",
+  "updatedAt": "2026-12-27T10:11:51.921Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -28,7 +28,7 @@
     {
       "label": "medium.com/tag/ctf-writeup",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -298,7 +298,7 @@
     {
       "label": "GitHub: exploit-poc in:topics",
       "ok": true,
-      "count": 11,
+      "count": 14,
       "error": null
     },
     {
