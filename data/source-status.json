@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:40:21.693Z",
+  "updatedAt": "2026-12-31T10:46:24.951Z",
   "sources": [
     {
       "label": "infosecwriteups.com",
@@ -10,7 +10,7 @@
     {
       "label": "medium.com/tag/bug-bounty",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
